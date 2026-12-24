@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>製作心得｜關於我｜KBO 主場巡禮</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 頂部固定導覽列 -->
+  <header class="navbar">
+    <a href="index.html" class="logo-text">KBO 主場巡禮</a>
+    <nav>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="seoul.html" class="nav-link">首爾首都圈</a>
+          <ul class="dropdown">
+            <li><a href="jamsil.html">首爾｜蠶室棒球場</a></li>
+            <li><a href="skydome.html">首爾｜高尺天空巨蛋</a></li>
+            <li><a href="ssg.html">仁川｜SSG登陸者球場</a></li>
+            <li><a href="kt.html">水原｜KT巫師球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="ccjl.html" class="nav-link">忠清道/全羅道</a>
+          <ul class="dropdown">
+            <li><a href="eagles.html">大田｜韓華生命鷹球場</a></li>
+            <li><a href="kia.html">光州｜起亞冠軍球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="gyeong.html" class="nav-link">慶尚道</a>
+          <ul class="dropdown">
+            <li><a href="lions.html">大邱｜三星獅樂園</a></li>
+            <li><a href="dinos.html">昌原｜NC恐龍球場</a></li>
+			  <li><a href="busan.html">釜山｜社稷棒球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="howbuy.html" class="nav-link">如何購票</a>
+          <ul class="dropdown">
+            <li><a href="online.html">線上購票</a></li>
+            <li><a href="ticket.html">現場購票</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="around.html" class="nav-link">球場周邊</a>
+          <ul class="dropdown">
+            <li><a href="food.html">美食</a></li>
+            <li><a href="shop.html">應援道具</a></li>
+            <li><a href="cheer.html">應援曲推薦</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="aboutme.html" class="nav-link">關於我</a>
+          <ul class="dropdown">
+            <li><a href="reflection.html">心得</a></li>
+            <li><a href="references.html">參考文獻</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 內容區 -->
+  <main class="detail-container" style="margin-top: 40px;">
+    <a href="aboutme.html" class="back-link">← 返回關於我</a>
+
+    <article class="detail-card">
+      <div class="detail-content">
+        <div class="detail-header">
+          <span class="card-tag">REFLECTION</span>
+          <h1>專案製作心得</h1>
+          <p class="detail-subtitle">從規劃架構、查證資料到親手完成網站的學習歷程</p>
+        </div>
+
+        <!-- 圓形頭像＋右文簡介（呼應上課示範 team.html 版型） -->
+        <div style="display: flex; align-items: center; gap: 28px; background-color: #f6f4f1; padding: 24px 28px; border-radius: 16px; margin-bottom: 32px; flex-wrap: wrap;">
+          <img src="images/avatar.jpg" alt="作者頭像" style="width: 120px; height: 120px; object-fit: cover; object-position: 65% center; border-radius: 50%; border: 3px solid #1D3557; flex-shrink: 0;">
+          <div style="flex: 1; min-width: 240px;">
+            <h2 style="margin: 0 0 8px 0; color: #1D3557; font-size: 1.3rem;">KBO 主場巡禮｜網站製作人</h2>
+            <p style="margin: 0; color: #2B2D42; line-height: 1.8;">身為喜歡棒球的球迷，一直覺得台灣的韓國職棒中文觀賽資訊比較分散。希望透過這次網站設計期末專案，整理出一份對海外球迷真正實用、結構清楚的赴韓看球指南。</p>
+          </div>
+        </div>
+
+        <section class="info-section">
+          <h2>為什麼選擇這個主題？</h2>
+          <p>近年越來越多台灣球迷會專程飛到韓國體驗 KBO 現場應援文化，但實際出發前卻常常卡在「不知道球場交通怎麼搭」、「不確定哪個售票平台需要韓國門號實名認證」等問題。因此我決定以「KBO 韓國職棒主場巡禮」為主題，將全韓國 9 座主場、購票攻略、球場美食、應援道具與應援曲全部整合成一個容易瀏覽的網站。</p>
+        </section>
+
+        <section class="info-section">
+          <h2>製作過程中的收穫與挑戰</h2>
+          <ul style="margin: 12px 0 12px 20px; line-height: 2;">
+            <li><strong>版面與導覽列的一致性：</strong>在製作十幾個分頁的過程中，學到如何透過統一的 CSS 樣式表（`css/style.css`）管理全站配色、固定導覽列與下拉選單，避免每頁樣式各自跑版。</li>
+            <li><strong>加入互動元件提升體驗：</strong>除了原本的靜態圖文，後來也參考課堂示範，用純 HTML、CSS 與 JavaScript 在首頁加入<strong>圖片輪播（Carousel）</strong>，並在購票與周邊頁面加入<strong>手風琴折疊選單（Accordion）</strong>，讓長篇攻略閱讀起來更清爽。</li>
+            <li><strong>資訊查證的細節：</strong>在撰寫線上購票頁時，特別針對「有沒有韓國門號與實名認證」做出區隔，並誠實補充國際版限制與第三方購票風險聲明，讓網站內容更貼近真實情況。</li>
+          </ul>
+        </section>
+
+        <section class="info-section">
+          <h2>結語</h2>
+          <p>完成這整個網站後很有成就感，不只更熟悉 HTML 與 CSS 的排版技巧，也學會從使用者的角度去思考「哪些資訊最有幫助、怎麼排最清楚」。未來如果有實際前往更多韓國球場朝聖，也很希望能把親手拍的照片和最新觀賽心得繼續更新到這個網站裡！</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <p>&copy; 2026 KBO 主場巡禮 | 網站設計期末專案</p>
+  </footer>
+
+</body>
+</html>

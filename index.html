@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>KBO 韓國職棒主場巡禮</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 頂部固定導覽列 -->
+  <header class="navbar">
+    <a href="index.html" class="logo-text">KBO 主場巡禮</a>
+    <nav>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="seoul.html" class="nav-link">首爾首都圈</a>
+          <ul class="dropdown">
+            <li><a href="jamsil.html">首爾｜蠶室棒球場</a></li>
+            <li><a href="skydome.html">首爾｜高尺天空巨蛋</a></li>
+            <li><a href="ssg.html">仁川｜SSG登陸者球場</a></li>
+            <li><a href="kt.html">水原｜KT巫師球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="ccjl.html" class="nav-link">忠清道/全羅道</a>
+          <ul class="dropdown">
+            <li><a href="eagles.html">大田｜韓華生命鷹球場</a></li>
+            <li><a href="kia.html">光州｜起亞冠軍球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="gyeong.html" class="nav-link">慶尚道</a>
+          <ul class="dropdown">
+            <li><a href="lions.html">大邱｜三星獅樂園</a></li>
+            <li><a href="dinos.html">昌原｜NC恐龍球場</a></li>
+			 <li><a href="busan.html">釜山｜社稷棒球場</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="howbuy.html" class="nav-link">如何購票</a>
+          <ul class="dropdown">
+            <li><a href="online.html">線上購票</a></li>
+            <li><a href="ticket.html">現場購票</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="around.html" class="nav-link">球場周邊</a>
+          <ul class="dropdown">
+            <li><a href="food.html">美食</a></li>
+            <li><a href="shop.html">應援道具</a></li>
+            <li><a href="cheer.html">應援曲推薦</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="aboutme.html" class="nav-link">關於我</a>
+          <ul class="dropdown">
+            <li><a href="reflection.html">心得</a></li>
+            <li><a href="references.html">參考文獻</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+<!-- 首頁圖片輪播（Carousel） -->
+  <section class="carousel" id="kboCarousel">
+
+    <div class="carousel-slide active">
+      <img src="images/banner1.png" alt="首爾 蠶室棒球場">
+      <div class="carousel-caption">
+        <h2>首爾｜蠶室棒球場</h2>
+        <p>LG 雙子與斗山熊共用主場，感受全韓國最火熱的「蠶室德比」應援氣氛</p>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="images/banner2.jpg" alt="首爾 高尺天空巨蛋">
+      <div class="carousel-caption">
+        <h2>首爾｜高尺天空巨蛋</h2>
+        <p>韓國首座全室內巨蛋棒球場，無論晴雨酷暑都能舒適看球</p>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="images/banner3.jpeg" alt="釜山 社稷棒球場">
+      <div class="carousel-caption">
+        <h2>釜山｜社稷棒球場</h2>
+        <p>號稱「世界最大的卡拉 OK」，體驗釜山樂天巨人球迷的震撼合唱</p>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="images/banner4.jpg" alt="大田 韓華生命鷹球場">
+      <div class="carousel-caption">
+        <h2>大田｜韓華生命鷹球場</h2>
+        <p>2025 年全新啟用的現代化新主場，搭配滿滿橘色應援海</p>
+      </div>
+    </div>
+
+    <!-- 左右箭頭 -->
+    <button type="button" class="carousel-btn prev" onclick="moveSlide(-1)" aria-label="上一張">&#10094;</button>
+    <button type="button" class="carousel-btn next" onclick="moveSlide(1)" aria-label="下一張">&#10095;</button>
+
+    <!-- 下方圓點 -->
+    <div class="carousel-dots">
+      <button type="button" class="carousel-dot active" onclick="goToSlide(0)" aria-label="第 1 張"></button>
+      <button type="button" class="carousel-dot" onclick="goToSlide(1)" aria-label="第 2 張"></button>
+      <button type="button" class="carousel-dot" onclick="goToSlide(2)" aria-label="第 3 張"></button>
+      <button type="button" class="carousel-dot" onclick="goToSlide(3)" aria-label="第 4 張"></button>
+    </div>
+  </section>
+  <!-- 主視覺區：KBO Logo + 官網按鈕 -->
+  <section class="hero">
+    <img src="images/kbologo.png" alt="KBO 韓國職棒聯盟 Logo" class="hero-logo">
+    <h1>KBO 韓國職棒主場巡禮</h1>
+    <p>專為海外球迷整理的中文化赴韓觀賽指南，一次掌握各隊球場、購票方式與應援攻略。</p>
+    <a href="https://www.koreabaseball.com/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+      前往 KBO 官方網站 →
+    </a>
+  </section>
+
+  <!-- 3×2 六大主選單卡片區 -->
+  <main class="container">
+    <div class="card-grid">
+
+      <a href="seoul.html" class="card">
+        <img src="images/seoul1.jpg" alt="首爾首都圈" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">AREA 01</span>
+          <h2 class="card-title">首爾首都圈</h2>
+          <p class="card-desc">高尺天空巨蛋、蠶室棒球場、SSG登陸者球場、KT巫師球場。</p>
+        </div>
+      </a>
+
+      <a href="ccjl.html" class="card">
+        <img src="images/ccjl1.jpg" alt="忠清道/全羅道" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">AREA 02</span>
+          <h2 class="card-title">忠清道 / 全羅道</h2>
+          <p class="card-desc">大田韓華生命鷹球場、光州起亞冠軍球場。</p>
+        </div>
+      </a>
+
+      <a href="gyeong.html" class="card">
+        <img src="images/gyeong1.jpg" alt="慶尚道" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">AREA 03</span>
+          <h2 class="card-title">慶尚道</h2>
+          <p class="card-desc">大邱三星獅樂園、昌原NC恐龍球場、釜山社稷棒球場。</p>
+        </div>
+      </a>
+
+      <a href="howbuy.html" class="card">
+        <img src="images/ticket1.jpg" alt="如何購票" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">GUIDE</span>
+          <h2 class="card-title">如何購票</h2>
+          <p class="card-desc">整理外國人線上購票與現場購票流程，輕鬆搶票進場。</p>
+        </div>
+      </a>
+
+      <a href="around.html" class="card">
+        <img src="images/around1.png" alt="球場周邊" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">CULTURE</span>
+          <h2 class="card-title">球場周邊</h2>
+          <p class="card-desc">必吃球場美食、特色應援道具與熱門應援曲推薦。</p>
+        </div>
+      </a>
+
+      <a href="aboutme.html" class="card">
+        <img src="images/aboutme.jpg" alt="關於我" class="card-img">
+        <div class="card-body">
+          <span class="card-tag">ABOUT</span>
+          <h2 class="card-title">關於我</h2>
+          <p class="card-desc">專案製作心得與相關資料參考文獻整理。</p>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <p>&copy; 2026 KBO 主場巡禮 | 網站設計期末專案</p>
+  </footer>
+<script>
+    var currentSlide = 0;
+    var slides = document.querySelectorAll('#kboCarousel .carousel-slide');
+    var dots = document.querySelectorAll('#kboCarousel .carousel-dot');
+
+    function showSlide(index) {
+      if (index >= slides.length) currentSlide = 0;
+      else if (index < 0) currentSlide = slides.length - 1;
+      else currentSlide = index;
+
+      for (var i = 0; i < slides.length; i++) {
+        slides[i].classList.remove('active');
+        dots[i].classList.remove('active');
+      }
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    function moveSlide(step) {
+      showSlide(currentSlide + step);
+    }
+
+    function goToSlide(index) {
+      showSlide(index);
+    }
+
+    // 每 4 秒自動切換下一張
+    setInterval(function () {
+      moveSlide(1);
+    }, 4000);
+  </script>
+</body>
+</html>
